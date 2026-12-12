@@ -101,7 +101,6 @@ footer .l{font-family:var(--script);font-size:2.2rem;color:var(--oro)}
 </head>
 <body>
 
-<!-- Rosa reutilizable (se pinta con el color del contenedor) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="rosa" viewBox="0 0 100 100">
     <g fill="currentColor" stroke="#000" stroke-opacity=".5" stroke-width="1.6">
@@ -207,7 +206,6 @@ footer .l{font-family:var(--script);font-size:2.2rem;color:var(--oro)}
   <div class="contacto">
     <p>Escríbenos por mensaje directo con la cantidad de rosas, los colores que quieres y la fecha en que lo necesitas. Con gusto te atendemos.</p>
     <p><a class="btn" id="wa" href="https://wa.me/5356872865">Escríbenos por WhatsApp</a></p>
-    <!-- <p>Instagram: <a href="https://instagram.com/tu_usuario">@tu_usuario</a></p> -->
     <p class="envios">¿Estás lejos? Si deseas que tu cariño llegue desde lejos, haz tu pedido. También puedes encargar y pagar desde Estados Unidos.</p>
   </div>
 </section>
@@ -218,10 +216,10 @@ footer .l{font-family:var(--script);font-size:2.2rem;color:var(--oro)}
 </footer>
 
 <script>
-// ===== CONFIGURA AQUÍ =====
-var WHATSAPP = "5350000000";   // número con código de país, sin + ni espacios
+
+var WHATSAPP = "5356872865";
 var PRECIOS = {1:1000,3:3000,7:5000,11:7000,15:9000,20:12000,25:14000,37:20000,77:40000,100:60000,150:100000};
-// ==========================
+
 var lista = document.getElementById("lista-precios");
 Object.keys(PRECIOS).forEach(function(k){
   var d = document.createElement("div");
